@@ -1,0 +1,123 @@
+{
+  "Malaria": {
+    "symptoms": ["fever", "chills", "sweating", "headache", "nausea", "vomiting", "body ache", "fatigue"],
+    "severity": "severe",
+    "duration": "1-3 weeks",
+    "description": "A mosquito-borne parasitic infection causing cyclical fevers and systemic symptoms. Prompt diagnosis and treatment are important to prevent complications.",
+    "recommendations": "Stay hydrated, rest, and seek medical care urgently for testing and treatment. Avoid self-medication and use bed nets and repellents to prevent mosquito bites.",
+    "icdCode": "B54"
+  },
+  "Dengue": {
+    "symptoms": ["high fever", "severe headache", "eye pain", "joint pain", "muscle pain", "nausea", "vomiting", "rash"],
+    "severity": "severe",
+    "duration": "1-2 weeks",
+    "description": "A mosquito-borne viral illness that can lead to plasma leakage and bleeding in severe cases. Platelet counts may drop during the illness.",
+    "recommendations": "Hydrate frequently, avoid aspirin and ibuprofen, and seek medical care for warning signs like abdominal pain or bleeding. Use mosquito control and repellents.",
+    "icdCode": "A97"
+  },
+  "Chikungunya": {
+    "symptoms": ["fever", "severe joint pain", "muscle pain", "headache", "fatigue", "rash"],
+    "severity": "moderate",
+    "duration": "1-2 weeks (joint pain may persist for months)",
+    "description": "A mosquito-borne viral disease marked by high fever and debilitating joint pain. Most patients recover, but arthralgia can be prolonged.",
+    "recommendations": "Rest, maintain hydration, and use paracetamol for fever and pain after ruling out dengue. Seek medical evaluation if pain is severe or persistent.",
+    "icdCode": "A92.0"
+  },
+  "Typhoid Fever": {
+    "symptoms": ["prolonged fever", "abdominal pain", "headache", "loss of appetite", "constipation", "diarrhea", "dry cough"],
+    "severity": "moderate",
+    "duration": "2-4 weeks",
+    "description": "A systemic bacterial infection (salmonella typhi) spread by contaminated food and water. Can cause intestinal complications if untreated.",
+    "recommendations": "Seek medical care for testing and antibiotics, drink safe water, and maintain hygiene. Avoid street food during outbreaks.",
+    "icdCode": "A01.0"
+  },
+  "Tuberculosis": {
+    "symptoms": ["persistent cough", "fever", "night sweats", "weight loss", "fatigue", "chest pain", "loss of appetite"],
+    "severity": "severe",
+    "duration": "weeks to months",
+    "description": "A bacterial infection typically affecting the lungs and spread via droplets. Requires multi-drug therapy and adherence to treatment.",
+    "recommendations": "Get evaluated at a designated center, follow the full treatment course, and ensure good ventilation. Screen close contacts as advised.",
+    "icdCode": "A16"
+  },
+  "Influenza (Flu)": {
+    "symptoms": ["fever", "sore throat", "cough", "runny nose", "body ache", "headache", "fatigue"],
+    "severity": "moderate",
+    "duration": "5-7 days",
+    "description": "A contagious respiratory viral illness with sudden onset fever and myalgias. Complications can occur in high-risk groups.",
+    "recommendations": "Rest, hydrate, and consider medical evaluation if high-risk or worsening. Practice hand hygiene and mask use during community spread.",
+    "icdCode": "J10"
+  },
+  "Common Cold": {
+    "symptoms": ["runny nose", "sneezing", "sore throat", "mild cough", "headache", "low grade fever", "fatigue"],
+    "severity": "mild",
+    "duration": "5-10 days",
+    "description": "A mild viral upper respiratory infection caused by rhinoviruses and others. Symptoms are self-limiting.",
+    "recommendations": "Rest, warm fluids, saline nasal rinses, and over-the-counter remedies if needed. Seek care if symptoms persist or worsen.",
+    "icdCode": "J00"
+  },
+  "COVID-19": {
+    "symptoms": ["fever", "dry cough", "sore throat", "shortness of breath", "loss of smell", "loss of taste", "fatigue", "headache"],
+    "severity": "moderate",
+    "duration": "1-2 weeks (longer in severe cases)",
+    "description": "A respiratory viral illness caused by sars-cov-2 with a wide spectrum of severity. Can cause respiratory and systemic complications.",
+    "recommendations": "Isolate if symptomatic, wear a mask, hydrate, and seek medical care for breathing difficulty or high-risk conditions. Follow local public health guidance.",
+    "icdCode": "U07.1"
+  },
+  "Acute Gastroenteritis": {
+    "symptoms": ["watery diarrhea", "vomiting", "abdominal cramps", "nausea", "fever", "dehydration", "weakness"],
+    "severity": "moderate",
+    "duration": "1-3 days (may extend to 5-7 days)",
+    "description": "Inflammation of the stomach and intestines from viral, bacterial, or parasitic causes, leading to diarrhea and vomiting.",
+    "recommendations": "Oral rehydration solution frequently, light meals, and seek care if blood in stool, severe dehydration, or high fever.",
+    "icdCode": "A09"
+  },
+  "Hepatitis A": {
+    "symptoms": ["fever", "fatigue", "loss of appetite", "nausea", "vomiting", "abdominal pain", "dark urine", "yellow eyes"],
+    "severity": "moderate",
+    "duration": "2-6 weeks",
+    "description": "A viral liver infection transmitted via the fecal-oral route, often through contaminated food or water.",
+    "recommendations": "Rest, avoid alcohol, maintain hydration, and seek medical advice for monitoring. Practice strict hand hygiene and safe food practices.",
+    "icdCode": "B15"
+  },
+  "Hepatitis E": {
+    "symptoms": ["fever", "fatigue", "nausea", "vomiting", "abdominal pain", "dark urine", "yellow eyes", "itchy skin"],
+    "severity": "moderate",
+    "duration": "2-6 weeks",
+    "description": "A viral hepatitis transmitted via contaminated water, with increased risk of severe disease in pregnancy.",
+    "recommendations": "Hydrate well, avoid alcohol, and seek medical care, especially if pregnant or jaundiced. Ensure safe drinking water.",
+    "icdCode": "B17.2"
+  },
+  "Leptospirosis": {
+    "symptoms": ["fever", "severe headache", "muscle pain", "red eyes", "nausea", "vomiting", "abdominal pain", "jaundice"],
+    "severity": "severe",
+    "duration": "1-2 weeks",
+    "description": "A bacterial illness from exposure to water or soil contaminated by animal urine. Can lead to kidney or liver complications.",
+    "recommendations": "Seek prompt medical care for testing and antibiotics. Avoid wading in floodwater and use protective footwear.",
+    "icdCode": "A27"
+  },
+  "Scrub Typhus": {
+    "symptoms": ["fever", "headache", "rash", "eschar", "muscle pain", "cough", "lymph node swelling"],
+    "severity": "severe",
+    "duration": "1-3 weeks",
+    "description": "A mite-borne rickettsial infection with fever and a characteristic eschar at the bite site. Delay in treatment can cause complications.",
+    "recommendations": "Seek medical evaluation for appropriate antibiotics. Prevent bites by using repellents and protective clothing in endemic areas.",
+    "icdCode": "A75.3"
+  },
+  "Community-Acquired Pneumonia": {
+    "symptoms": ["fever", "productive cough", "shortness of breath", "chest pain", "fatigue", "sweats", "chills"],
+    "severity": "severe",
+    "duration": "1-3 weeks",
+    "description": "An infection of the lung tissue acquired outside hospitals, causing inflammation and impaired gas exchange.",
+    "recommendations": "Seek medical care for evaluation and possible antibiotics. Rest, hydrate, and monitor for worsening breathing or confusion.",
+    "icdCode": "J18.9"
+  },
+  "Urinary Tract Infection": {
+    "symptoms": ["burning urination", "frequent urination", "urgent urination", "lower abdominal pain", "cloudy urine", "strong urine odor", "low grade fever"],
+    "severity": "moderate",
+    "duration": "3-7 days",
+    "description": "A bacterial infection of the urinary tract, commonly causing dysuria and frequency. Needs prompt treatment to prevent complications.",
+    "recommendations": "Increase fluid intake, do not delay urination, and seek medical care for testing and antibiotics if needed.",
+    "icdCode": "N39.0"
+  }
+}
+
